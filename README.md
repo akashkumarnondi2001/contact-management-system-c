@@ -19,7 +19,7 @@ A menu-driven console **Contact Management System** built in **C** utilizing str
 ### 🔐 Default Login Credentials
 
 Use the following credentials to access the main menu:
-* **Username:** `Akash Nondi`
+* **Username:** `Akash Kumar Nondi`
 * **Password:** `1234`
 
 ---
